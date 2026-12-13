@@ -9,11 +9,35 @@ const projects = [
     link: "https://github.com/testcontainers/testcontainers-java/pull/11965",
   },
   {
-    title: "AI Interview Assistant",
-    description: "An AI-powered tool to practice interviews with feedback.",
-    tags: ["Python", "Gemini API"],
-    link: "https://github.com/devsuyash-Hq",
-  },
+  title: "AI Interview Assistant",
+  description: "An AI-powered tool to practice interviews with personalized feedback.",
+  tags: ["Python", "Gemini API"],
+  link: "https://github.com/devsuyash-Hq/Ai-interview-assistant",
+},
+{
+  title: "InterviewRAG",
+  description: "A Retrieval-Augmented Generation (RAG) application that retrieves relevant information from documents and provides context-aware AI answers.",
+  tags: ["Python", "RAG", "Vector Database", "LLM"],
+  link: "https://github.com/devsuyash-Hq/interviewrag",
+},
+{
+  title: "MCP Server - Descope",
+  description: "An MCP server that connects AI assistants with external tools and services through the Model Context Protocol.",
+  tags: ["Python", "MCP", "Descope", "AI"],
+  link: "https://github.com/devsuyash-Hq/mcp-server-descope",
+},
+{
+  title: "RAG Application",
+  description: "A document-based question-answering application that uses embeddings and semantic search to retrieve relevant information.",
+  tags: ["Python", "RAG", "Ollama", "Embeddings"],
+  link: "https://github.com/devsuyash-Hq/RAGv",
+},
+{
+  title: "Student Management System",
+  description: "A Java-based application for managing student records and performing student-related operations.",
+  tags: ["Java", "Spring Boot", "MySQL"],
+  link: "https://github.com/devsuyash-Hq/Student-Management-System",
+},
 ];
 
 export default function ProjectsPage() {
